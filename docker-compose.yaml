@@ -16,3 +16,14 @@ services:
     container_name: tola-client
     ports:
       - "7001:80"
+
+  fastapi:
+    build:
+      context: ./fastpi
+      dockerfile: Dockerfile
+    container_name: fastapi
+    ports:
+      - "7002:8000"
+
+
+      
