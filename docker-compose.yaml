@@ -23,7 +23,6 @@ services:
       dockerfile: Dockerfile
     container_name: fastapi
     ports:
-      - "7002:8000"
+      - "7022:8000"
 
 
-      
