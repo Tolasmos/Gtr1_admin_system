@@ -6,7 +6,7 @@ PROTOCOL = "mongodb"
 USERNAME = os.getenv("MONGO_USERNAME", "admin")
 PASSWORD = os.getenv("MONGO_PASSWORD", "adminadmin")
 HOST = os.getenv("MONGO_HOST", "localhost")
-PORT = os.getenv("MONGO_PORT", "8029")
+PORT = os.getenv("MONGO_PORT", "7050")
 
 client = MongoClient(f"{PROTOCOL}://{USERNAME}:{PASSWORD}@{HOST}:{PORT}")
 db = client["database"]

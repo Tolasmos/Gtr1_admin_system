@@ -43,7 +43,7 @@ services:
       - MONGO_INITDB_ROOT_USERNAME=$MONGO_INITDB_USERNAME
       - MONGO_INITDB_ROOT_PASSWORD=$MONGO_INITDB_PASSWORD
     ports:
-      - "8029:27017"
+      - "7050:27017"
     volumes:
       - mongo_data:/data/db
 volumes:
