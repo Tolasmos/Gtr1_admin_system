@@ -21,7 +21,7 @@ services:
     build:
       context: .
       dockerfile: fastapi/Dockerfile
-    container_name: fastapi
+    container_name: tola-fastapi
     ports:
       - "8028:8000"
     depends_on:
@@ -38,7 +38,7 @@ services:
     build:
       context: .
       dockerfile: mongodb/Dockerfile
-    container_name: mongodb
+    container_name: tola-mongodb
     environment:
       - MONGO_INITDB_ROOT_USERNAME=$MONGO_INITDB_USERNAME
       - MONGO_INITDB_ROOT_PASSWORD=$MONGO_INITDB_PASSWORD
