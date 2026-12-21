@@ -5,7 +5,7 @@ from pymongo import MongoClient
 PROTOCOL = "mongodb"
 USERNAME = os.getenv("MONGO_USERNAME", "admin")
 PASSWORD = os.getenv("MONGO_PASSWORD", "adminadmin")
-HOST = os.getenv("MONGO_HOST", "localhost")
+HOST = os.getenv("MONGO_HOST", "mongodb")
 PORT = os.getenv("MONGO_PORT", "7050")
 
 client = MongoClient(f"{PROTOCOL}://{USERNAME}:{PASSWORD}@{HOST}:{PORT}")
@@ -26,6 +26,7 @@ def create_user(username: str, password: str):
 def read_user():
     result = []
     for doc in db["user"].find():
+        doc["_id"] = str(doc["_id"])
         result.append(doc)
     print("read")
     return result
